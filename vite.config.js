@@ -116,7 +116,7 @@ function legalPagesPlugin() {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${title} – Terraink</title>
+    <title>${title} – Kr3 Maps</title>
     <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
     <style>
       body {
@@ -142,7 +142,7 @@ function legalPagesPlugin() {
   </head>
   <body>
     <main>
-      <a class="back-link" href="/">&larr; Back to Terraink</a>
+      <a class="back-link" href="/">&larr; Back to Kr3 Maps</a>
 ${body}
     </main>
   </body>
@@ -411,6 +411,9 @@ function localUpdatesPlugin() {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the site from /<repo>/; scripts/deploy-pages.sh sets
+  // BASE_PATH to that folder. Locally it stays at the root.
+  base: process.env.BASE_PATH || "/",
   plugins: [
     react(),
     adsensePlugin(),

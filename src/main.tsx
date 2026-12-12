@@ -52,7 +52,7 @@ if (typeof displayModeQuery.addEventListener === "function") {
 
 if ("serviceWorker" in navigator && !isNativePlatform()) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/sw.js").catch((error) => {
+    navigator.serviceWorker.register("sw.js").catch((error) => {
       console.warn("Service worker registration failed", error);
     });
   });
