@@ -18,4 +18,4 @@ export interface AppThemeSpec {
   text?: string;
 }
 
-export const STANDARD_LOGO = "/assets/logo.svg";
+export const STANDARD_LOGO = "assets/logo.svg";

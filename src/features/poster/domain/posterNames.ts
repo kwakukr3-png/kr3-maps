@@ -39,10 +39,10 @@ export function resolvePosterNames({
   let autoTitle: string;
   let autoSubtitle: string;
   if (zoom >= COUNTRY_VIEW_ZOOM_LEVEL) {
-    autoTitle = city || location || "Hanover";
-    autoSubtitle = country || "Germany";
+    autoTitle = city || location || "Sunyani";
+    autoSubtitle = country || "Ghana";
   } else if (zoom >= CONTINENT_VIEW_ZOOM_LEVEL) {
-    autoTitle = country || "Germany";
+    autoTitle = country || "Ghana";
     autoSubtitle = continent || "Europe";
   } else {
     autoTitle = continent || "Earth";

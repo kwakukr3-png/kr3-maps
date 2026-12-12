@@ -34,7 +34,7 @@ import { useAppTheme } from "@/features/appTheme/application/useAppTheme";
 import type { SearchResult } from "@/features/location/domain/types";
 
 const CLOSE_ANIMATION_MS = 220;
-const DEFAULT_LOCATION_LABEL = "Hanover, Region Hannover, Lower Saxony, Germany";
+const DEFAULT_LOCATION_LABEL = "Sunyani, Bono Region, Ghana";
 
 interface PendingLocation {
   label: string;
@@ -45,7 +45,7 @@ interface PendingLocation {
   continent: string;
 }
 
-/** "Hanover" rather than "Hanover, Region Hannover, Lower Saxony, Germany". */
+/** "Hanover" rather than "Sunyani, Bono Region, Ghana". */
 function shortPlaceName(place: SearchResult): string {
   return place.city?.trim() || place.label.split(",")[0].trim() || place.label;
 }
@@ -285,7 +285,7 @@ export default function StartupLocationModal({
       >
         <div className="startup-location-logo-wrap" aria-hidden="true">
           <img className="startup-location-logo" src={logo} alt="" />
-          <p className="startup-location-app-name">Terraink</p>
+          <p className="startup-location-app-name">Kr3 Maps</p>
         </div>
         <div className="startup-location-card is-visible">
           <CampaignIntro campaign={campaign} />
@@ -310,7 +310,7 @@ export default function StartupLocationModal({
     >
       <div className="startup-location-logo-wrap" aria-hidden="true">
         <img className="startup-location-logo" src={logo} alt="" />
-        <p className="startup-location-app-name">Terraink</p>
+        <p className="startup-location-app-name">Kr3 Maps</p>
       </div>
 
       <div className="startup-location-card is-visible">

@@ -33,11 +33,11 @@ export const DEFAULT_CONTAINER_PX = 600;
 /** Duration (ms) for flyTo animation when selecting a location. */
 export const FLY_TO_DURATION_MS = 1800;
 
-/** Hanover, Germany — default fallback when geolocation is denied. */
-export const DEFAULT_LAT = 52.3759;
-export const DEFAULT_LON = 9.732;
-export const DEFAULT_CITY = "Hanover";
-export const DEFAULT_COUNTRY = "Germany";
+/** Sunyani, Ghana — default fallback when geolocation is denied. */
+export const DEFAULT_LAT = 7.3384;
+export const DEFAULT_LON = -2.3309;
+export const DEFAULT_CITY = "Sunyani";
+export const DEFAULT_COUNTRY = "Ghana";
 
 /**
  * The sidebar ad in the poster preview panel is OFF unless
@@ -68,9 +68,9 @@ export const KOFI_URL = import.meta.env.VITE_KOFI_URL ?? "";
 
 /** The complete video guide, offered after downloads. Replace to change the video. */
 export const VIDEO_GUIDE_URL =
-  import.meta.env.VITE_VIDEO_GUIDE_URL ?? "https://youtu.be/Eitp-_LAqlc";
+  import.meta.env.VITE_VIDEO_GUIDE_URL ?? "";
 /** Self-hosted thumbnail (no request to YouTube until the user clicks). */
-export const VIDEO_GUIDE_THUMBNAIL = "/assets/video-guide.jpg";
+export const VIDEO_GUIDE_THUMBNAIL = "assets/video-guide.jpg";
 
 export interface DonationLink {
   name: string;
@@ -111,12 +111,12 @@ export const DEVELOPER_NAME = import.meta.env.VITE_DEVELOPER_NAME ?? "";
 export const DEVELOPER_PROFILE_URL =
   import.meta.env.VITE_DEVELOPER_PROFILE_URL ?? "";
 export const APP_CREDIT_URL =
-  import.meta.env.VITE_APP_CREDIT_URL ?? "terraink.app";
+  import.meta.env.VITE_APP_CREDIT_URL ?? "Kr3 Maps";
 export const APP_VERSION = String(
   import.meta.env.VITE_APP_VERSION ?? "0.0.0",
 ).trim();
 export const UPDATES_URL = String(
-  import.meta.env.VITE_UPDATES_URL ?? "/updates.json",
+  import.meta.env.VITE_UPDATES_URL ?? "updates.json",
 ).trim();
 
 export const INSTALL_DIAGNOSTICS_ENABLED = false;

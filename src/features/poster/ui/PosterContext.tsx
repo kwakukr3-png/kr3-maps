@@ -71,7 +71,7 @@ const defaultLayoutHeightCm = Number(
   defaultLayoutOption?.heightCm ?? DEFAULT_POSTER_HEIGHT_CM,
 );
 const DEFAULT_LOCATION_LABEL =
-  "Hanover, Region Hannover, Lower Saxony, Germany";
+  "Sunyani, Bono Region, Ghana";
 
 export const DEFAULT_FORM: PosterForm = {
   location: DEFAULT_LOCATION_LABEL,
@@ -82,8 +82,8 @@ export const DEFAULT_FORM: PosterForm = {
   height: String(defaultLayoutHeightCm),
   theme: defaultThemeName,
   layout: defaultLayoutId,
-  displayCity: "Hanover",
-  displayCountry: "Germany",
+  displayCity: "Sunyani",
+  displayCountry: "Ghana",
   displayContinent: "Europe",
   posterTitle: "",
   colorBrightness: "0",
