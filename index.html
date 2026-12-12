@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <!-- SVG for modern browsers, sized PNGs for fallback, apple-touch-icon for iOS -->
+    <link rel="icon" type="image/svg+xml" href="/kr3-maps/assets/logo.svg" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/kr3-maps/assets/favicon-32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/kr3-maps/assets/favicon-16.png"
+    />
+    <!-- Google wants a search favicon larger than 48px; it does not read
+         site.webmanifest, so the 192px icon has to be declared here too. -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/kr3-maps/assets/icon-192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/kr3-maps/assets/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/kr3-maps/site.webmanifest" />
+    <title>Kr3 Maps: Free Map Poster & Wallpaper Creator</title>
+
+    <!-- Primary SEO -->
+    <meta
+      name="description"
+      content="Free online map poster and wallpaper generator. Design custom, print-ready map art for any city or location — export as PNG, PDF, or SVG. No sign-up required."
+    />
+    <meta
+      name="keywords"
+      content="free map poster creator, free map poster generator, map wallpaper creator, map wallpaper generator, map poster maker, custom map art, map wall art, city map poster, print map poster, map art generator, OpenStreetMap poster, free map print, terraink"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="google-site-verification"
+      content="%VITE_GOOGLE_SITE_VERIFICATION%"
+    />
+    <meta name="author" content="Kr3 Maps" />
+    <meta name="copyright" content="Kr3 Maps" />
+    <!-- Plain-text site summary for AI agents (llmstxt.org) -->
+    <link rel="describedby" type="text/markdown" href="/kr3-maps/llms.txt" />
+
+    <!-- Theme colour -->
+    <meta name="theme-color" content="#0a1824" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Kr3 Maps" />
+    <meta name="msapplication-TileColor" content="#0a1824" />
+    <link rel="mask-icon" href="/kr3-maps/assets/logo.svg" color="#0a1824" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kr3 Maps" />
+    <meta
+      property="og:title"
+      content="Kr3 Maps: Free Map Poster & Wallpaper Creator"
+    />
+    <meta
+      property="og:description"
+      content="Free online map poster and wallpaper generator. Design custom, print-ready map art for any city or location — export as PNG, PDF, or SVG. No sign-up required."
+    />
+    <meta
+      property="og:image"
+      content="/kr3-maps/assets/banner.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Kr3 Maps — free map poster and wallpaper creator"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Kr3 Maps: Free Map Poster & Wallpaper Creator"
+    />
+    <meta
+      name="twitter:description"
+      content="Free online map poster and wallpaper generator. Design custom, print-ready map art for any city or location — export as PNG, PDF, or SVG. No sign-up required."
+    />
+    <meta
+      name="twitter:image"
+      content="/kr3-maps/assets/banner.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Kr3 Maps — free map poster and wallpaper creator"
+    />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "/#organization",
+            "name": "Kr3 Maps",
+            "url": "",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "/assets/icon-512.png",
+              "width": 512,
+              "height": 512
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "/#webapp",
+            "name": "Kr3 Maps",
+            "alternateName": [
+              "Kr3 Maps Map Poster Creator",
+              "Kr3 Maps Map Wallpaper Generator"
+            ],
+            "url": "",
+            "description": "Free online map poster and wallpaper generator. Design custom, print-ready map art for any city or location — export as PNG, PDF, or SVG. No sign-up required.",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a modern web browser",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "screenshot": "/assets/banner.png",
+            "featureList": [
+              "Free map poster creator for any city or location",
+              "Map wallpaper generator with custom styles",
+              "High-resolution PNG, PDF, and SVG export",
+              "Powered by OpenStreetMap data",
+              "Dozens of curated map themes",
+              "Custom colour palettes",
+              "Typography controls with self-hosted typefaces",
+              "No sign-up or account required",
+              "Works entirely in your browser"
+            ],
+            "keywords": "free map poster creator, map wallpaper generator, map poster maker, custom map art, city map print",
+            "creator": { "@id": "/#organization" }
+          }
+        ]
+      }
+    </script>
+    <!-- Consent Mode v2 — must load before GA4 and the ad script -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      // Default for the rest of the world: granted (no consent banner is
+      // shown outside regulated regions, so denying here would block GA/ads
+      // permanently for those visitors).
+      gtag("consent", "default", {
+        ad_storage: "granted",
+        ad_user_data: "granted",
+        ad_personalization: "granted",
+        analytics_storage: "granted",
+      });
+
+      // Stricter default for regulated regions (EEA + UK + Switzerland):
+      // denied until the user grants consent via the CMP banner. The
+      // region-scoped default takes precedence for these countries.
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "denied",
+        wait_for_update: 500,
+        region: [
+          "AT",
+          "BE",
+          "BG",
+          "HR",
+          "CY",
+          "CZ",
+          "DK",
+          "EE",
+          "FI",
+          "FR",
+          "DE",
+          "GR",
+          "HU",
+          "IE",
+          "IT",
+          "LV",
+          "LT",
+          "LU",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SK",
+          "SI",
+          "ES",
+          "SE",
+          "IS",
+          "LI",
+          "NO",
+          "GB",
+          "CH",
+        ],
+      });
+    </script>
+
+    <!-- GA4 -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=%VITE_GA_MEASUREMENT_ID%"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "%VITE_GA_MEASUREMENT_ID%", {
+        anonymize_ip: true,
+      });
+    </script>
+
+    <!-- AdSense account tag — injected by the adsense plugin when
+         VITE_ADSENSE_AD_CLIENT is set. The ad script loads from the app. -->
+    
+    <script type="module" crossorigin src="/kr3-maps/assets/index-CHSGncbb.js"></script>
+    <link rel="modulepreload" crossorigin href="/kr3-maps/assets/vendor-react-Bx6Fl_3q.js">
+    <link rel="modulepreload" crossorigin href="/kr3-maps/assets/vendor-icons-Bwu-Cvjj.js">
+    <link rel="modulepreload" crossorigin href="/kr3-maps/assets/vendor-maplibre-core-BuVa1PQr.js">
+    <link rel="stylesheet" crossorigin href="/kr3-maps/assets/vendor-maplibre-core-DImHIY2q.css">
+    <link rel="stylesheet" crossorigin href="/kr3-maps/assets/index-BPoY9Uf8.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
