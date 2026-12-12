@@ -5,7 +5,7 @@
       "done": "Terminé"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Kr3 Maps",
       "pin": "Épingle",
       "heart": "Cœur",
       "home": "Maison",
@@ -152,12 +152,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Installez Terraink pour un accès plus rapide et une meilleure expérience.",
+      "deferred": "Installez Kr3 Maps pour un accès plus rapide et une meilleure expérience.",
       "addToHomeScreen": "Ajouter à l’écran d’accueil",
       "maybeLater": "Plus tard",
       "diagnostics": "Diagnostic",
       "iosHint": "Touchez <share/> puis <strong>Sur l’écran d’accueil</strong> pour un accès plus rapide et une meilleure expérience.",
-      "androidHint": "Pour un accès plus rapide et une meilleure expérience, installez Terraink depuis le menu de votre navigateur : <strong>Installer l’application</strong> ou <strong>Ajouter à l’écran d’accueil</strong>"
+      "androidHint": "Pour un accès plus rapide et une meilleure expérience, installez Kr3 Maps depuis le menu de votre navigateur : <strong>Installer l’application</strong> ou <strong>Ajouter à l’écran d’accueil</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Diagnostic d’installation",
@@ -276,7 +276,7 @@
       "longitude": "Longitude (facultatif)"
     },
     "geo": {
-      "deniedNative": "L’accès à la position est bloqué. Activez la localisation pour Terraink dans les réglages de votre appareil, puis réessayez.",
+      "deniedNative": "L’accès à la position est bloqué. Activez la localisation pour Kr3 Maps dans les réglages de votre appareil, puis réessayez.",
       "deniedBrowser": "L’accès à la position est bloqué. Autorisez la localisation dans les réglages de votre navigateur, puis réessayez.",
       "unsupported": "La localisation n’est pas prise en charge par ce navigateur.",
       "insecure": "La localisation nécessite une connexion sécurisée (HTTPS).",
@@ -327,7 +327,12 @@
       "zoomLevel": "Niveau de zoom",
       "rotateLeft": "Pivoter de 15° à gauche",
       "rotateRight": "Pivoter de 15° à droite",
-      "rotationAngle": "Angle de rotation"
+      "rotationAngle": "Angle de rotation",
+      "globe": "Globe",
+      "globeTitle": "Faites tourner le globe et volez vers un lieu",
+      "globeHint": "Glissez pour tourner · cliquez un lieu pour y voler",
+      "globeFlyIn": "Aller à {{place}}",
+      "globeClose": "Fermer"
     },
     "typography": {
       "style": "STYLE",
@@ -406,7 +411,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink fête {{name}}",
+      "title": "Kr3 Maps fête {{name}}",
       "hint": "Essayez les nouveaux thèmes."
     }
   },
@@ -567,11 +572,11 @@
     "support": {
       "close": "Fermer",
       "headline": "✨ Votre affiche est prête !",
-      "text": "Suivez Terraink sur Instagram pour des idées de cartes, des conseils de design et les dernières nouveautés — et montrez les affiches que vous créez.",
+      "text": "Suivez Kr3 Maps sur Instagram pour des idées de cartes, des conseils de design et les dernières nouveautés — et montrez les affiches que vous créez.",
       "followUs": "Suivez-nous",
-      "videoText": "Envie d'en faire plus avec Terraink ? Regardez le guide de 6 minutes sur tous les menus.",
+      "videoText": "Envie d'en faire plus avec Kr3 Maps ? Regardez le guide de 6 minutes sur tous les menus.",
       "videoWatch": "Voir sur YouTube",
-      "videoAlt": "Guide vidéo de Terraink"
+      "videoAlt": "Guide vidéo de Kr3 Maps"
     },
     "errors": {
       "mapNotReady": "La carte n’est pas prête.",
@@ -625,7 +630,7 @@
       "imprint": "Mentions légales",
       "privacy": "Confidentialité",
       "cookieSettings": "Cookies",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Fait avec <heart>❤︎</heart> à Hanovre, Allemagne",
+      "madeWith": "Kr3 Maps v{{version}} | Based on Terraink © Yousuf Amanuel",
       "mapData": "Données cartographiques © <link>contributeurs OpenStreetMap</link>",
       "moreAttribution": "Plus de crédits cartographiques"
     },
@@ -653,24 +658,24 @@
       "close": "Fermer {{title}}"
     },
     "ad": {
-      "label": "Les pubs gardent Terraink gratuit"
+      "label": "Les pubs gardent Kr3 Maps gratuit"
     },
     "about": {
-      "dialog": "À propos de Terraink"
+      "dialog": "À propos de Kr3 Maps"
     },
     "info": {
       "helpTitle": "Aidez-nous à grandir",
-      "helpCopy": "Terraink est 100 % côté client et open source. Aidez-nous à construire l’avenir de l’art cartographique en contribuant à notre feuille de route !",
+      "helpCopy": "Kr3 Maps est 100 % côté client et open source. Aidez-nous à construire l’avenir de l’art cartographique en contribuant à notre feuille de route !",
       "supportProject": "Soutenir le projet",
       "spreadWord": "Faire passer le mot",
       "supportMission": "Soutenir la mission",
       "githubRepo": "Dépôt GitHub",
-      "openRepo": "Ouvrir le dépôt Terraink sur GitHub",
-      "starRepo": "Mettre une étoile à Terraink sur GitHub",
+      "openRepo": "Ouvrir le dépôt Kr3 Maps sur GitHub",
+      "starRepo": "Mettre une étoile à Kr3 Maps sur GitHub",
       "star": "Étoile",
       "donate": "Faire un don",
-      "donateLabel": "Soutenez Terraink et faites un don pour le garder gratuit",
-      "follow": "Suivre Terraink sur {{network}}",
+      "donateLabel": "Soutenez Kr3 Maps et faites un don pour le garder gratuit",
+      "follow": "Suivre Kr3 Maps sur {{network}}",
       "credits": "Mentionnez-nous pour aider d’autres personnes à découvrir l’outil",
       "builtWith": {
         "title": "Conçu avec",
@@ -686,7 +691,7 @@
       "githubRepository": "Dépôt GitHub"
     },
     "header": {
-      "logoAlt": "Logo Terraink",
+      "logoAlt": "Logo Kr3 Maps",
       "tagline": "Créateur gratuit d’affiches et fonds d’écran cartographiques",
       "about": "À propos"
     },
@@ -713,7 +718,7 @@
       "doneEditing": "Terminer"
     },
     "donate": {
-      "intro": "Soutenez Terraink et les projets libres sur lesquels il repose. Les liens s’ouvrent dans un nouvel onglet."
+      "intro": "Soutenez Kr3 Maps et les projets libres sur lesquels il repose. Les liens s’ouvrent dans un nouvel onglet."
     }
   },
   "updates": {
@@ -753,7 +758,7 @@
     "error": "Impossible de charger ce document — veuillez réessayer plus tard."
   },
   "meta": {
-    "title": "Terraink : créateur gratuit d'affiches et de fonds d'écran cartographiques",
+    "title": "Kr3 Maps : créateur gratuit d'affiches et de fonds d'écran cartographiques",
     "description": "Générateur gratuit d'affiches et de fonds d'écran cartographiques. Créez une carte personnalisée, prête à imprimer, de n'importe quelle ville ou lieu — export en PNG, PDF ou SVG. Sans inscription."
   },
   "hints": {

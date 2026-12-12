@@ -566,3 +566,85 @@
     grid-template-columns: auto minmax(120px, 1fr) auto;
   }
 }
+
+/* ── Globe view: spin the Earth, then fly into the poster ── */
+
+.globe-view {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  background: var(--globe-space, #0a1628);
+  transition: opacity 0.45s ease;
+}
+
+.globe-view.is-leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.globe-map {
+  position: absolute;
+  inset: 0;
+}
+
+.globe-ui {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  pointer-events: none;
+}
+
+.globe-ui > * {
+  pointer-events: auto;
+}
+
+.globe-hint {
+  margin: 0;
+  font-family: "Spline Sans Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--globe-accent, #d9b04a);
+  opacity: 0.85;
+}
+
+.globe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.globe-pin {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--globe-accent, #d9b04a);
+  animation: globe-pin-pulse 1.8s ease-out infinite;
+}
+
+@keyframes globe-pin-pulse {
+  from {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--globe-accent, #d9b04a) 60%, transparent);
+  }
+  to {
+    box-shadow: 0 0 0 16px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-view {
+    transition: none;
+  }
+
+  .globe-pin {
+    animation: none;
+  }
+}

@@ -12,6 +12,7 @@ import AdUnit from "@/shared/ui/AdUnit";
 import { AD_SLOT_SIDEBAR, ADS_SIDEBAR_ENABLED } from "@/core/config";
 import { useMapSync } from "@/features/map/application/useMapSync";
 import MapPreview from "@/features/map/ui/MapPreview";
+import GlobeView from "@/features/map/ui/GlobeView";
 import MarkerOverlay from "@/features/markers/ui/MarkerOverlay";
 import RouteOverlay from "@/features/routes/ui/RouteOverlay";
 import RouteEndpointsOverlay from "@/features/routes/ui/RouteEndpointsOverlay";
@@ -20,6 +21,7 @@ import PosterTextOverlay from "./PosterTextOverlay";
 import SettingsInfo from "./SettingsInfo";
 import MapPrimaryControls from "./MapPrimaryControls";
 import {
+  GlobeIcon,
   PlusIcon,
   MinusIcon,
   RotateIcon,
@@ -51,7 +53,7 @@ import { resolvePosterNames } from "@/features/poster/domain/posterNames";
 import { getThemeColorByPath } from "@/features/theme/domain/colorPaths";
 
 const DEFAULT_LOCATION_LABEL =
-  "Hanover, Region Hannover, Lower Saxony, Germany";
+  "Sunyani, Bono Region, Ghana";
 
 export default function PreviewPanel() {
   const { t } = useTranslation();
@@ -85,6 +87,7 @@ export default function PreviewPanel() {
   const [mapBearing, setMapBearing] = useState(0);
   const [isRotationEnabled, setIsRotationEnabled] = useState(false);
   const [isMobileViewport, setIsMobileViewport] = useState(false);
+  const [isGlobeOpen, setIsGlobeOpen] = useState(false);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -216,6 +219,37 @@ export default function PreviewPanel() {
     setIsEditing(false);
     setIsRotationEnabled(false);
   }, []);
+
+  const handleOpenGlobe = useCallback(() => setIsGlobeOpen(true), []);
+  const handleCloseGlobe = useCallback(() => setIsGlobeOpen(false), []);
+
+  useEffect(() => {
+    if (!isGlobeOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsGlobeOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isGlobeOpen]);
+
+  // A place clicked on the globe becomes the poster's location.
+  const handleGlobePick = useCallback(
+    (lon: number, lat: number) => {
+      settleLocationName(lat, lon);
+      dispatch({
+        type: "SET_FORM_FIELDS",
+        fields: { latitude: lat.toFixed(6), longitude: lon.toFixed(6) },
+      });
+      void reverseGeocodeCoordinates(lat, lon)
+        .then((resolved) => {
+          dispatch({ type: "SELECT_LOCATION", location: { ...resolved, lat, lon } });
+        })
+        .catch(() => {
+          // Coordinates are already set; the name stays as it was.
+        });
+    },
+    [dispatch, settleLocationName],
+  );
 
   const handleToggleRotation = useCallback(() => {
     setIsRotationEnabled((prev) => !prev);
@@ -493,6 +527,19 @@ export default function PreviewPanel() {
             template={posterLayout}
           />
 
+          {isGlobeOpen ? (
+            <GlobeView
+              style={mapStyle}
+              center={mapCenter}
+              targetZoom={mapZoom - Math.log2(Math.max(1, overzoomScale))}
+              spaceColor={effectiveTheme.ui.bg}
+              accentColor={effectiveTheme.ui.text}
+              placeName={form.displayCity || cityLabel}
+              onPick={handleGlobePick}
+              onClose={handleCloseGlobe}
+            />
+          ) : null}
+
           <div className="map-controls" aria-label={t("poster.controls.mapControls")}>
             {!isEditing ? (
               <>
@@ -506,6 +553,16 @@ export default function PreviewPanel() {
                     onStartEditing={handleStartEditing}
                     onFinishEditing={handleFinishEditing}
                   />
+                  <button
+                    type="button"
+                    className="map-control-btn"
+                    onClick={handleOpenGlobe}
+                    title={t("poster.controls.globeTitle")}
+                    disabled={isGlobeOpen || isMarkerEditorActive}
+                  >
+                    <GlobeIcon />
+                    <span>{t("poster.controls.globe")}</span>
+                  </button>
                 </div>
               </>
             ) : (

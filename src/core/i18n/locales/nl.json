@@ -5,7 +5,7 @@
       "done": "Klaar"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Kr3 Maps",
       "pin": "Pin",
       "heart": "Hart",
       "home": "Huis",
@@ -151,12 +151,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Installeer Terraink voor snellere toegang.",
+      "deferred": "Installeer Kr3 Maps voor snellere toegang.",
       "addToHomeScreen": "Zet op beginscherm",
       "maybeLater": "Later",
       "diagnostics": "Diagnose",
       "iosHint": "Tik op <share/> en dan op <strong>Zet op beginscherm</strong> voor snellere toegang en een betere ervaring.",
-      "androidHint": "Voor snellere toegang en een betere ervaring installeer je Terraink via het browsermenu: <strong>App installeren</strong> of <strong>Toevoegen aan startscherm</strong>"
+      "androidHint": "Voor snellere toegang en een betere ervaring installeer je Kr3 Maps via het browsermenu: <strong>App installeren</strong> of <strong>Toevoegen aan startscherm</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Installatiediagnose",
@@ -275,7 +275,7 @@
       "longitude": "Lengte (optioneel)"
     },
     "geo": {
-      "deniedNative": "Locatietoegang is geblokkeerd. Schakel locatie voor Terraink in via de instellingen van je apparaat en probeer het opnieuw.",
+      "deniedNative": "Locatietoegang is geblokkeerd. Schakel locatie voor Kr3 Maps in via de instellingen van je apparaat en probeer het opnieuw.",
       "deniedBrowser": "Locatietoegang is geblokkeerd. Schakel locatietoestemming in via je browserinstellingen en probeer het opnieuw.",
       "unsupported": "Locatie wordt niet ondersteund door deze browser.",
       "insecure": "Locatie vereist HTTPS.",
@@ -325,7 +325,12 @@
       "zoomLevel": "Zoomniveau",
       "rotateLeft": "15° naar links",
       "rotateRight": "15° naar rechts",
-      "rotationAngle": "Rotatiehoek"
+      "rotationAngle": "Rotatiehoek",
+      "globe": "Globe",
+      "globeTitle": "Draai de globe en vlieg naar een plek",
+      "globeHint": "Sleep om te draaien · klik een plek om erheen te vliegen",
+      "globeFlyIn": "Naar {{place}}",
+      "globeClose": "Sluiten"
     },
     "typography": {
       "style": "STIJL",
@@ -404,7 +409,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink viert {{name}}",
+      "title": "Kr3 Maps viert {{name}}",
       "hint": "Probeer de nieuwe thema's."
     }
   },
@@ -565,11 +570,11 @@
     "support": {
       "close": "Sluiten",
       "headline": "✨ Je poster is klaar!",
-      "text": "Volg Terraink op Instagram voor frisse kaartideeën, ontwerptips en de nieuwste functies — en laat de posters zien die je maakt.",
+      "text": "Volg Kr3 Maps op Instagram voor frisse kaartideeën, ontwerptips en de nieuwste functies — en laat de posters zien die je maakt.",
       "followUs": "Volg ons",
-      "videoText": "Meer uit Terraink halen? Bekijk de gids van 6 minuten over alle menu's.",
+      "videoText": "Meer uit Kr3 Maps halen? Bekijk de gids van 6 minuten over alle menu's.",
       "videoWatch": "Bekijk op YouTube",
-      "videoAlt": "Terraink-videogids"
+      "videoAlt": "Kr3 Maps-videogids"
     },
     "errors": {
       "mapNotReady": "De kaart is nog niet klaar.",
@@ -623,7 +628,7 @@
       "imprint": "Colofon",
       "privacy": "Privacy",
       "cookieSettings": "Cookies",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Gemaakt met <heart>❤︎</heart> in Hannover, Duitsland",
+      "madeWith": "Kr3 Maps v{{version}} | Based on Terraink © Yousuf Amanuel",
       "mapData": "Kaartgegevens © <link>OpenStreetMap contributors</link>",
       "moreAttribution": "Meer vermeldingen"
     },
@@ -651,24 +656,24 @@
       "close": "{{title}} sluiten"
     },
     "ad": {
-      "label": "Advertenties houden Terraink gratis"
+      "label": "Advertenties houden Kr3 Maps gratis"
     },
     "about": {
-      "dialog": "Over Terraink"
+      "dialog": "Over Kr3 Maps"
     },
     "info": {
       "helpTitle": "Help ons groeien",
-      "helpCopy": "Terraink draait 100% in je browser en is open source. Help mee de toekomst van kaartkunst te bouwen door bij te dragen aan onze roadmap!",
+      "helpCopy": "Kr3 Maps draait 100% in je browser en is open source. Help mee de toekomst van kaartkunst te bouwen door bij te dragen aan onze roadmap!",
       "supportProject": "Steun het project",
       "spreadWord": "Vertel het door",
       "supportMission": "Steun de missie",
       "githubRepo": "GitHub-repo",
-      "openRepo": "Terraink-repo op GitHub openen",
-      "starRepo": "Ster Terraink op GitHub",
+      "openRepo": "Kr3 Maps-repo op GitHub openen",
+      "starRepo": "Ster Kr3 Maps op GitHub",
       "star": "Ster",
       "donate": "Doneren",
-      "donateLabel": "Doneer om Terraink gratis te houden",
-      "follow": "Volg Terraink op {{network}}",
+      "donateLabel": "Doneer om Kr3 Maps gratis te houden",
+      "follow": "Volg Kr3 Maps op {{network}}",
       "credits": "Vermeld de bron zodat anderen de tool ontdekken",
       "builtWith": {
         "title": "Gemaakt met",
@@ -684,7 +689,7 @@
       "githubRepository": "GitHub-repository"
     },
     "header": {
-      "logoAlt": "Terraink-logo",
+      "logoAlt": "Kr3 Maps-logo",
       "tagline": "Gratis kaartposters en achtergronden",
       "about": "Over"
     },
@@ -711,7 +716,7 @@
       "doneEditing": "Klaar"
     },
     "donate": {
-      "intro": "Steun Terraink en de open projecten waarop het draait. Links openen in een nieuw tabblad."
+      "intro": "Steun Kr3 Maps en de open projecten waarop het draait. Links openen in een nieuw tabblad."
     }
   },
   "updates": {
@@ -751,7 +756,7 @@
     "error": "Dit document kon niet worden geladen — probeer het later opnieuw."
   },
   "meta": {
-    "title": "Terraink: gratis maker van kaartposters en wallpapers",
+    "title": "Kr3 Maps: gratis maker van kaartposters en wallpapers",
     "description": "Gratis online generator voor kaartposters en wallpapers. Ontwerp eigen, drukklare kaartkunst van elke stad of locatie en exporteer als PNG, PDF of SVG. Geen account nodig."
   },
   "hints": {

@@ -5,7 +5,7 @@
       "done": "完了"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Kr3 Maps",
       "pin": "ピン",
       "heart": "ハート",
       "home": "ホーム",
@@ -150,12 +150,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Terrainkをインストールすると、すばやく快適に使えます。",
+      "deferred": "Kr3 Mapsをインストールすると、すばやく快適に使えます。",
       "addToHomeScreen": "ホーム画面に追加",
       "maybeLater": "あとで",
       "diagnostics": "診断",
       "iosHint": "<share/>をタップして<strong>ホーム画面に追加</strong>を選ぶと、すばやく快適に使えます。",
-      "androidHint": "すばやく快適に使うには、ブラウザのメニューからTerrainkをインストールしてください：<strong>アプリをインストール</strong>または<strong>ホーム画面に追加</strong>"
+      "androidHint": "すばやく快適に使うには、ブラウザのメニューからKr3 Mapsをインストールしてください：<strong>アプリをインストール</strong>または<strong>ホーム画面に追加</strong>"
     },
     "diagnostics": {
       "ariaLabel": "インストール診断",
@@ -274,7 +274,7 @@
       "longitude": "経度（任意）"
     },
     "geo": {
-      "deniedNative": "位置情報へのアクセスがブロックされています。端末の設定でTerrainkの位置情報を許可してから、もう一度お試しください。",
+      "deniedNative": "位置情報へのアクセスがブロックされています。端末の設定でKr3 Mapsの位置情報を許可してから、もう一度お試しください。",
       "deniedBrowser": "位置情報へのアクセスがブロックされています。ブラウザの設定で位置情報を許可してから、もう一度お試しください。",
       "unsupported": "このブラウザは位置情報に対応していません。",
       "insecure": "位置情報の利用には安全な接続（HTTPS）が必要です。",
@@ -323,7 +323,12 @@
       "zoomLevel": "ズームレベル",
       "rotateLeft": "左に15度回転",
       "rotateRight": "右に15度回転",
-      "rotationAngle": "回転角度"
+      "rotationAngle": "回転角度",
+      "globe": "地球儀",
+      "globeTitle": "地球儀を回して場所へ飛ぶ",
+      "globeHint": "ドラッグで回転 · 場所をクリックで移動",
+      "globeFlyIn": "{{place}}へ",
+      "globeClose": "閉じる"
     },
     "typography": {
       "style": "スタイル",
@@ -402,7 +407,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink で {{name}} を楽しもう",
+      "title": "Kr3 Maps で {{name}} を楽しもう",
       "hint": "新しいテーマを試してみよう。"
     }
   },
@@ -563,11 +568,11 @@
     "support": {
       "close": "閉じる",
       "headline": "✨ ポスターができました！",
-      "text": "InstagramでTerrainkをフォローして、マップのアイデアやデザインのコツ、最新機能をチェックしましょう。作ったポスターもぜひ見せてください。",
+      "text": "InstagramでKr3 Mapsをフォローして、マップのアイデアやデザインのコツ、最新機能をチェックしましょう。作ったポスターもぜひ見せてください。",
       "followUs": "フォローする",
-      "videoText": "Terraink をもっと活用したい方へ。全メニューを 6 分で紹介するガイドをご覧ください。",
+      "videoText": "Kr3 Maps をもっと活用したい方へ。全メニューを 6 分で紹介するガイドをご覧ください。",
       "videoWatch": "YouTube で見る",
-      "videoAlt": "Terraink 動画ガイド"
+      "videoAlt": "Kr3 Maps 動画ガイド"
     },
     "errors": {
       "mapNotReady": "マップの準備ができていません。",
@@ -621,7 +626,7 @@
       "imprint": "運営者情報",
       "privacy": "プライバシー",
       "cookieSettings": "Cookie設定",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | ドイツ・ハノーファーで <heart>❤︎</heart> を込めて制作",
+      "madeWith": "Kr3 Maps v{{version}} | Based on Terraink © Yousuf Amanuel",
       "mapData": "地図データ © <link>OpenStreetMap contributors</link>",
       "moreAttribution": "その他の地図クレジット"
     },
@@ -649,24 +654,24 @@
       "close": "{{title}}を閉じる"
     },
     "ad": {
-      "label": "広告でTerrainkは無料です"
+      "label": "広告でKr3 Mapsは無料です"
     },
     "about": {
-      "dialog": "Terrainkについて"
+      "dialog": "Kr3 Mapsについて"
     },
     "info": {
       "helpTitle": "開発を応援",
-      "helpCopy": "Terrainkは完全にクライアント側で動くオープンソースです。ロードマップに参加して、マップアートの未来をいっしょに作りましょう！",
+      "helpCopy": "Kr3 Mapsは完全にクライアント側で動くオープンソースです。ロードマップに参加して、マップアートの未来をいっしょに作りましょう！",
       "supportProject": "プロジェクトを応援",
       "spreadWord": "シェアする",
       "supportMission": "活動を応援",
       "githubRepo": "GitHubリポジトリ",
-      "openRepo": "GitHubでTerrainkのリポジトリを開く",
-      "starRepo": "GitHubでTerrainkにスターを付ける",
+      "openRepo": "GitHubでKr3 Mapsのリポジトリを開く",
+      "starRepo": "GitHubでKr3 Mapsにスターを付ける",
       "star": "スター",
       "donate": "寄付",
-      "donateLabel": "Terrainkを無料で続けるために寄付で応援",
-      "follow": "{{network}}でTerrainkをフォロー",
+      "donateLabel": "Kr3 Mapsを無料で続けるために寄付で応援",
+      "follow": "{{network}}でKr3 Mapsをフォロー",
       "credits": "クレジットを入れて、このツールを広めましょう",
       "builtWith": {
         "title": "使用サービス",
@@ -682,7 +687,7 @@
       "githubRepository": "GitHubリポジトリ"
     },
     "header": {
-      "logoAlt": "Terrainkのロゴ",
+      "logoAlt": "Kr3 Mapsのロゴ",
       "tagline": "無料のマップポスター・壁紙メーカー",
       "about": "概要"
     },
@@ -709,7 +714,7 @@
       "doneEditing": "編集を終了"
     },
     "donate": {
-      "intro": "Terraink と、それを支えるオープンなプロジェクトを応援できます。リンクは新しいタブで開きます。"
+      "intro": "Kr3 Maps と、それを支えるオープンなプロジェクトを応援できます。リンクは新しいタブで開きます。"
     }
   },
   "updates": {
@@ -749,7 +754,7 @@
     "error": "このドキュメントを読み込めませんでした。しばらくしてからもう一度お試しください。"
   },
   "meta": {
-    "title": "Terraink: 無料の地図ポスター・壁紙作成ツール",
+    "title": "Kr3 Maps: 無料の地図ポスター・壁紙作成ツール",
     "description": "無料のオンライン地図ポスター・壁紙ジェネレーター。好きな都市や場所の印刷に対応したオリジナル地図アートをデザインし、PNG、PDF、SVGで書き出せます。登録不要。"
   },
   "hints": {

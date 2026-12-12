@@ -5,7 +5,7 @@
       "done": "Fatto"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Kr3 Maps",
       "pin": "Pin",
       "heart": "Cuore",
       "home": "Casa",
@@ -152,12 +152,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Installa Terraink per un accesso più rapido e un'esperienza migliore.",
+      "deferred": "Installa Kr3 Maps per un accesso più rapido e un'esperienza migliore.",
       "addToHomeScreen": "Aggiungi a Home",
       "maybeLater": "Più tardi",
       "diagnostics": "Diagnostica",
       "iosHint": "Tocca <share/> poi <strong>Aggiungi alla schermata Home</strong> per un accesso più rapido e un'esperienza migliore.",
-      "androidHint": "Per un accesso più rapido e un'esperienza migliore, installa Terraink dal menu del browser: <strong>Installa app</strong> o <strong>Aggiungi a schermata Home</strong>"
+      "androidHint": "Per un accesso più rapido e un'esperienza migliore, installa Kr3 Maps dal menu del browser: <strong>Installa app</strong> o <strong>Aggiungi a schermata Home</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Diagnostica installazione",
@@ -276,7 +276,7 @@
       "longitude": "Longitudine (opz.)"
     },
     "geo": {
-      "deniedNative": "L'accesso alla posizione è bloccato. Abilita la posizione per Terraink nelle Impostazioni del dispositivo, poi riprova.",
+      "deniedNative": "L'accesso alla posizione è bloccato. Abilita la posizione per Kr3 Maps nelle Impostazioni del dispositivo, poi riprova.",
       "deniedBrowser": "L'accesso alla posizione è bloccato. Abilita il permesso di posizione nelle impostazioni del browser, poi riprova.",
       "unsupported": "La posizione non è supportata da questo browser.",
       "insecure": "La posizione richiede una connessione sicura (HTTPS).",
@@ -327,7 +327,12 @@
       "zoomLevel": "Livello di zoom",
       "rotateLeft": "Ruota di 15° a sinistra",
       "rotateRight": "Ruota di 15° a destra",
-      "rotationAngle": "Angolo di rotazione"
+      "rotationAngle": "Angolo di rotazione",
+      "globe": "Globo",
+      "globeTitle": "Ruota il globo e vola verso un luogo",
+      "globeHint": "Trascina per ruotare · clicca un luogo per volarci",
+      "globeFlyIn": "Vola a {{place}}",
+      "globeClose": "Chiudi"
     },
     "typography": {
       "style": "STILE",
@@ -406,7 +411,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink festeggia {{name}}",
+      "title": "Kr3 Maps festeggia {{name}}",
       "hint": "Prova i nuovi temi."
     }
   },
@@ -567,11 +572,11 @@
     "support": {
       "close": "Chiudi",
       "headline": "✨ Il tuo poster è pronto!",
-      "text": "Segui Terraink su Instagram per nuove idee di mappe, consigli di design e le ultime novità, e mostra i poster che crei.",
+      "text": "Segui Kr3 Maps su Instagram per nuove idee di mappe, consigli di design e le ultime novità, e mostra i poster che crei.",
       "followUs": "Seguici",
-      "videoText": "Vuoi sfruttare di più Terraink? Guarda la guida di 6 minuti a tutti i menu.",
+      "videoText": "Vuoi sfruttare di più Kr3 Maps? Guarda la guida di 6 minuti a tutti i menu.",
       "videoWatch": "Guarda su YouTube",
-      "videoAlt": "Videoguida di Terraink"
+      "videoAlt": "Videoguida di Kr3 Maps"
     },
     "errors": {
       "mapNotReady": "La mappa non è pronta.",
@@ -625,7 +630,7 @@
       "imprint": "Note legali",
       "privacy": "Privacy",
       "cookieSettings": "Cookie",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Fatto con <heart>❤︎</heart> a Hannover, Germania",
+      "madeWith": "Kr3 Maps v{{version}} | Based on Terraink © Yousuf Amanuel",
       "mapData": "Dati mappa © <link>contributori di OpenStreetMap</link>",
       "moreAttribution": "Altre attribuzioni"
     },
@@ -653,24 +658,24 @@
       "close": "Chiudi {{title}}"
     },
     "ad": {
-      "label": "Gli annunci mantengono Terraink gratuito"
+      "label": "Gli annunci mantengono Kr3 Maps gratuito"
     },
     "about": {
-      "dialog": "Informazioni su Terraink"
+      "dialog": "Informazioni su Kr3 Maps"
     },
     "info": {
       "helpTitle": "Aiutaci a crescere",
-      "helpCopy": "Terraink funziona al 100% nel tuo browser ed è open source. Aiutaci a costruire il futuro della map art contribuendo alla nostra roadmap!",
+      "helpCopy": "Kr3 Maps funziona al 100% nel tuo browser ed è open source. Aiutaci a costruire il futuro della map art contribuendo alla nostra roadmap!",
       "supportProject": "Sostieni il progetto",
       "spreadWord": "Passaparola",
       "supportMission": "Sostieni la missione",
       "githubRepo": "Repo GitHub",
-      "openRepo": "Apri il repository di Terraink su GitHub",
-      "starRepo": "Metti una stella a Terraink su GitHub",
+      "openRepo": "Apri il repository di Kr3 Maps su GitHub",
+      "starRepo": "Metti una stella a Kr3 Maps su GitHub",
       "star": "Stella",
       "donate": "Dona",
-      "donateLabel": "Sostieni Terraink e dona per mantenerlo gratuito",
-      "follow": "Segui Terraink su {{network}}",
+      "donateLabel": "Sostieni Kr3 Maps e dona per mantenerlo gratuito",
+      "follow": "Segui Kr3 Maps su {{network}}",
       "credits": "Cita la fonte per aiutare altri a scoprire lo strumento",
       "builtWith": {
         "title": "Realizzato con",
@@ -686,7 +691,7 @@
       "githubRepository": "Repository GitHub"
     },
     "header": {
-      "logoAlt": "Logo di Terraink",
+      "logoAlt": "Logo di Kr3 Maps",
       "tagline": "Creatore gratuito di poster e sfondi con mappe",
       "about": "Info"
     },
@@ -713,7 +718,7 @@
       "doneEditing": "Fine"
     },
     "donate": {
-      "intro": "Sostieni Terraink e i progetti open source su cui si basa. I link si aprono in una nuova scheda."
+      "intro": "Sostieni Kr3 Maps e i progetti open source su cui si basa. I link si aprono in una nuova scheda."
     }
   },
   "updates": {
@@ -753,7 +758,7 @@
     "error": "Impossibile caricare questo documento, riprova più tardi."
   },
   "meta": {
-    "title": "Terraink: Creatore Gratuito di Poster e Sfondi con Mappe",
+    "title": "Kr3 Maps: Creatore Gratuito di Poster e Sfondi con Mappe",
     "description": "Generatore online gratuito di poster e sfondi con mappe. Crea mappe personalizzate pronte per la stampa di qualsiasi città o luogo ed esportale in PNG, PDF o SVG. Nessuna registrazione."
   },
   "hints": {
