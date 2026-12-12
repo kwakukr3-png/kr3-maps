@@ -32,8 +32,12 @@ Then open http://localhost:5173.
 
 ## Put it online
 
-Every push to `main` builds the site and publishes it to GitHub Pages
-(`.github/workflows/pages.yml`).
+The live site is served by GitHub Pages from the `gh-pages` branch. After changing the code, publish the
+new version with:
+
+```bash
+sh scripts/deploy-pages.sh
+```
 
 ## Credits and license
 
