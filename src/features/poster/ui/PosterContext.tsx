@@ -55,6 +55,7 @@ import {
 } from "@/features/layout/infrastructure/layoutRepository";
 import { formatLayoutCm } from "@/features/layout/domain/layoutMatcher";
 import { defaultThemeName } from "@/features/theme/infrastructure/themeRepository";
+import { readPlaceFromUrl } from "@/features/location/infrastructure/externalPlace";
 import {
   DEFAULT_POSTER_WIDTH_CM,
   DEFAULT_POSTER_HEIGHT_CM,
@@ -171,12 +172,33 @@ function applyLastPlaceToForm(form: PosterForm): PosterForm {
   };
 }
 
+/**
+ * A link that names a place (?lat=…&lon=…&name=…) opens the map there, so the
+ * map's first move doesn't put the poster back on the last place.
+ */
+function applyLinkedPlaceToForm(form: PosterForm): PosterForm {
+  const place =
+    typeof window === "undefined" ? null : readPlaceFromUrl(window.location.search);
+  if (!place) return form;
+  const named = place.name
+    ? { location: place.name, displayCity: place.name.split(",")[0].trim() }
+    : {};
+  return {
+    ...form,
+    ...named,
+    latitude: place.lat.toFixed(6),
+    longitude: place.lon.toFixed(6),
+  };
+}
+
 function buildInitialState(): PosterState {
   const userDefaults = loadUserDefaults();
   return {
     // A running campaign opens on its main theme, unless one was saved.
     form: applyCampaignStart(
-      applyLastPlaceToForm(applyUserDefaultsToForm(DEFAULT_FORM, userDefaults)),
+      applyLinkedPlaceToForm(
+        applyLastPlaceToForm(applyUserDefaultsToForm(DEFAULT_FORM, userDefaults)),
+      ),
       Boolean(userDefaults.theme),
       userDefaults.fontFamily !== undefined,
     ),

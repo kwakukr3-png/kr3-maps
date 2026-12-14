@@ -9,6 +9,7 @@ import {
 } from "@/core/config";
 import { geocodeLocation, reverseGeocodeCoordinates } from "@/core/services";
 import { GEOLOCATION_TIMEOUT_MS } from "@/features/map/infrastructure";
+import { readPlaceFromUrl } from "@/features/location/infrastructure/externalPlace";
 import {
   getGeolocationFailureMessage,
   requestCurrentPositionWithRetry,
@@ -67,7 +68,10 @@ export default function StartupLocationModal({
     windowHidden && campaign !== null && !isCampaignSeen(campaign.id),
   );
   // Turned off, nothing to announce: open straight on the last place.
-  const [skipWindow] = useState(windowHidden && !campaignOnly);
+  // A link that names a place (?lat=…&lon=…) opens straight on that place.
+  const [skipWindow] = useState(
+    (windowHidden && !campaignOnly) || readPlaceFromUrl(window.location.search) !== null,
+  );
   const [isOpen, setIsOpen] = useState(!skipWindow);
   const { logo } = useAppTheme();
   const [isClosing, setIsClosing] = useState(false);
